@@ -1,4 +1,6 @@
 # Bindings
+Feel free to do a pull request or file an issue if you want a binding added to the list
+
 | Language | platform | APIs | URL |
 | --- | --- | --- | --- |
 | C | MacOS, Linux, Windows | OpenGL, DirectX, Vulkan, Buffer | (This Repo) |
