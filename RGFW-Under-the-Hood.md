@@ -12,4 +12,4 @@ These articles can be accessed on GitHub and several other article websites.
 
 [Using Cocoa in Pure C](https://github.com/ColleagueRiley/Cocoa-in-Pure-C)
 
-[X11 Drag 'n Drop](https://github.com/ColleagueRiley/X11-Drag-n-Drop-WIP)
+[X11 Drag 'n Drop](https://github.com/ColleagueRiley/X11-Drag-n-Drop)
