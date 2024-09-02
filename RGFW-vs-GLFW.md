@@ -29,7 +29,7 @@ GLFW, on the other hand, mostly handles events via callbacks. This is less flexi
 
 RGFW is also designed to be portable and lightweight, using a less complicated design philosophy with few internal abstractions. GLFW, however, has a more abstract design philosophy, focusing on functional programming and loading functions inside objects of C structures. This makes GLFW's source code significantly larger.
 
-There is a [GitHub repository that builds GLFW into a single-header library](https://github.com/SasLuca/glfw-single-header/blob/master/example/glfw.h). The output cannot be viewed directly on GitHub because it is ~10 MB. RGFW, on the other hand, can be viewed on GitHub because it is only ~240 KB.
+There is a [GitHub repository that builds GLFW into a single-header library](https://github.com/SasLuca/glfw-single-header/blob/master/example/glfw.h). The output cannot be viewed directly on GitHub because it is ~10 MB. RGFW, on the other hand, can be viewed on GitHub because it is only ~280 KB.
 
 # Feature Comparison
 
@@ -37,7 +37,7 @@ There is a [GitHub repository that builds GLFW into a single-header library](htt
 |----------------------------|----------------------------|---------------------------|
 | .o size (avg)              | 46 KB                      | 280 KB                    |
 | .so size (avg)             | 94 KB                      | 433 KB                    |
-| .h size                    | 224.1 KB                   | 256 KB                    |
+| .h size                    | 283 KB                     | 256 KB                    |
 | Memory usage (Linux)       | ~40 MiB                    | 55.9 MiB                  |
 | FPS counter                | ✓                          | X                         |
 | Multi-threading            | ✓                          | X                         |
