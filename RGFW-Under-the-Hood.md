@@ -9,3 +9,7 @@ These articles can be accessed on GitHub and several other article websites.
 [Raw mouse input](https://github.com/ColleagueRiley/raw-mouse-input)
 
 [software rendering](https://github.com/ColleagueRiley/Software-Rendering)
+
+[Using Cocoa in Pure C](https://github.com/ColleagueRiley/Cocoa-in-Pure-C)
+
+[X11 Drag 'n Drop](https://github.com/ColleagueRiley/X11-Drag-n-Drop-WIP)
