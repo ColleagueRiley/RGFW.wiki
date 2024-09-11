@@ -15,3 +15,5 @@ These articles can be accessed on GitHub and several other article websites.
 [X11 Drag 'n Drop](https://github.com/ColleagueRiley/X11-Drag-n-Drop)
 
 [clipboard Copy/Paste](https://github.com/ColleagueRiley/Clipboard-Copy-Paste)
+
+[window and mouse icons](https://github.com/ColleagueRiley/mouse-and-window-icons)
