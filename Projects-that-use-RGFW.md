@@ -22,6 +22,10 @@ Raylib uses RGFW as an optional alternative platform.
 ## Claymore
 [Claymore](https://github.com/Code-Nycticebus/claymore) is a C Game Engine designed by Nycticebus that uses RGFW as a backend.
 
+## Floyd 
+
+[Floyd](https://therohans.com/floyd/) is a sleek desktop music player for MacOS, Ubuntu and Windows that plays MP3, FLAC, and WAV files, made with RGFW.
+
 ## Silk
 [Silk](https://github.com/itsYakub/Silk) is a single-header 2D graphics library that renders via software rendering. The repo includes examples using multiple libraries, including RGFW.
 
