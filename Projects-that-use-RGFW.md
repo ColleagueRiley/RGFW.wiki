@@ -31,6 +31,9 @@ Raylib uses RGFW as an optional alternative platform.
 
 [example_rgfw](https://github.com/itsYakub/Silk/tree/main/examples/example_rgfw)
 
+## RSoft (by the author of RGFW)
+[RSoft](https://github.com/ColleagueRiley/rsoft) is a software rendering library oriented around math, it uses RGFW for its examples.
+
 ## PureDoom-RGFW
 [PureDOOM-RGFW](https://github.com/ColleagueRiley/PureDoom-RGFW) is an example of the PureDOOM source port, using RGFW and miniaudio.
 
