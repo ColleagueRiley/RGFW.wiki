@@ -24,7 +24,10 @@ Raylib uses RGFW as an optional alternative platform.
 
 ## Floyd 
 
-[Floyd](https://therohans.com/floyd/) is a sleek desktop music player for MacOS, Ubuntu and Windows that plays MP3, FLAC, and WAV files, made with RGFW.
+[Floyd](https://therohans.com/floyd/) is a sleek desktop music player for MacOS, Ubuntu and Windows that plays MP3, FLAC, and WAV files, made with RGFW. (closed source & commercial)
+
+## discrete-mirage
+[discrete-mirage](https://github.com/dairin0d/discrete-mirage/) is a C Library for software rendering rendering voxel models. The library includes a demo that uses RGFW. 
 
 ## Silk
 [Silk](https://github.com/itsYakub/Silk) is a single-header 2D graphics library that renders via software rendering. The repo includes examples using multiple libraries, including RGFW.
