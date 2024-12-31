@@ -43,7 +43,7 @@ There is a [GitHub repository that builds GLFW into a single-header library](htt
 | Multi-threading            | ✓                          | X                         |
 | Drag and drop (input)      | ✓                          | ✓                         |
 | Drag and drop (output)     | X                          | X                         |
-| Joystick input             | ~ (no macOS support)       | ✓                         |
+| Joystick input             | ✓                          | ✓                         |
 | Live window struct         | ✓                          | X                         |
 | Event pipeline (dynamic)   | ✓                          | X                         |
 | Multi-buffering            | ✓                          | ✓                         |
