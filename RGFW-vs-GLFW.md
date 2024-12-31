@@ -56,7 +56,7 @@ There is a [GitHub repository that builds GLFW into a single-header library](htt
 | Transparent window         | ✓                          | ✓                         |
 | Key strings                | ✓                          | ✓                         |
 | Custom cursors             | ✓                          | ✓                         |
-| Wayland                    | ~(experimental or XWayland)| ✓                         |
+| Wayland                    | ~(experimental or XWayland)| ~(experimental or XWayland)|
 | OpenGL                     | ✓                          | ✓                         |
 | Vulkan                     | ✓                          | ✓                         |
 | OpenGL ES                  | ✓                          | ✓                         |
