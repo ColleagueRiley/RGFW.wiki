@@ -32,6 +32,9 @@ Raylib uses RGFW as an optional alternative platform.
 ## Silk
 [Silk](https://github.com/itsYakub/Silk) is a single-header 2D graphics library that renders via software rendering. The repo includes examples using multiple libraries, including RGFW.
 
+## nishbox
+[nishbox](https://github.com/NishiOwO/nishbox/tree/master) WIP multiplayer sandbox game 
+
 [example_rgfw](https://github.com/itsYakub/Silk/tree/main/examples/example_rgfw)
 
 ## RSoft (by the author of RGFW)
@@ -55,6 +58,3 @@ It uses RGFW for it's examples
 [RFont](https://github.com/ColleagueRiley/RFont) is a simple-to-use single-header modular font rendering library written in C. 
 
 It uses RGFW for it's examples
-
-## nishbox
-[nishbox](https://github.com/NishiOwO/nishbox/tree/master) WIP multiplayer sandbox game 
