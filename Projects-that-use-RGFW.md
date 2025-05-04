@@ -60,5 +60,5 @@ It uses RGFW for it's examples
 
 It uses RGFW for it's examples
 
-# Quke (RGFW)
+## Quke (RGFW)
 [Quake (RGFW)](https://github.com/NishiOwO/quake) A Quake port that uses RGFW.
