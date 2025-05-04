@@ -27,15 +27,16 @@ Raylib uses RGFW as an optional alternative platform.
 [Floyd](https://therohans.com/floyd/) is a sleek desktop music player for MacOS, Ubuntu and Windows that plays MP3, FLAC, and WAV files, made with RGFW. (closed source & commercial)
 
 ## discrete-mirage
-[discrete-mirage](https://github.com/dairin0d/discrete-mirage/) is a C Library for software rendering rendering voxel models. The library includes a demo that uses RGFW. 
+[discrete-mirage](https://github.com/dairin0d/discrete-mirage/) is a C Library for software rendering voxel models. The library includes a demo that uses RGFW. 
 
 ## Silk
 [Silk](https://github.com/itsYakub/Silk) is a single-header 2D graphics library that renders via software rendering. The repo includes examples using multiple libraries, including RGFW.
 
 [example_rgfw](https://github.com/itsYakub/Silk/tree/main/examples/example_rgfw)
 
-## nishbox
-[nishbox](https://github.com/NishiOwO/nishbox/tree/master) WIP multiplayer sandbox game 
+## GoldFish / nishbox
+[GoldFish](https://github.com/pyrite-dev/goldfish) game engine made with an RGFW backend. 
+[nishbox](https://github.com/pyrite-dev/nishbox) WIP multiplayer sandbox game that uses gold
 
 ## RSoft (by the author of RGFW)
 [RSoft](https://github.com/ColleagueRiley/rsoft) is a software rendering library oriented around math, it uses RGFW for its examples.
@@ -55,6 +56,9 @@ It uses RGFW for it's examples
 [![AltText](https://github.com/ColleagueRiley/ColleagueRiley/blob/main/rfont.png?raw=true)](https://github.com/ColleagueRiley/RFont)\
 (image functions as a button)
 
-[RFont](https://github.com/ColleagueRiley/RFont) is a simple-to-use single-header modular font rendering library written in C. 
+[RFont](https://github.com/ColleagueRiley/RFont) is a simple-to-use, single-header modular font rendering library written in C. 
 
 It uses RGFW for it's examples
+
+# Quke (RGFW)
+[Quake (RGFW)](https://github.com/NishiOwO/quake) A Quake port that uses RGFW.
