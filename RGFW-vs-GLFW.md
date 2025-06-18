@@ -40,7 +40,6 @@ There is a [GitHub repository that builds GLFW into a single-header library](htt
 | .h size                    | 283 KB                     | 256 KB                    |
 | Memory usage (Linux)       | ~40 MiB                    | 55.9 MiB                  |
 | FPS counter                | ✓                          | X                         |
-| Multi-threading            | ✓                          | X                         |
 | Drag and drop (input)      | ✓                          | ✓                         |
 | Drag and drop (output)     | X                          | X                         |
 | Joystick input             | ✓                          | ✓                         |
