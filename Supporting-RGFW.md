@@ -1,5 +1,6 @@
 Things you can do if you want to support the development of RGFW:
 
+- Sponsor me on GitHub
 - File issues of bugs, potential bugs, potential performance issues you find or any suggestions you have.
 - Code reviews, code reviews are always accepted
   
