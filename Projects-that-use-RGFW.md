@@ -10,15 +10,6 @@ Feel free to do a PR or file an issue if you want something added to the list
 
 It uses RGFW as a backend.
 
-## Raylib
-[Raylib](https://github.com/raysan5/raylib) is a simple and easy-to-use library to enjoy videogames programming.
-
-Raylib uses RGFW as an optional alternative platform.
-[rcore_desktop_rgfw.c](https://github.com/raysan5/raylib/blob/master/src/platforms/rcore_desktop_rgfw.c)
-
-### Raylib GO
-[Raylib](https://github.com/gen2brain/raylib-go) go bindings for Raylib. With explicit support for RGFW. (PLATFORM_DESKTOP_RGFW) 
-
 ## Claymore
 [Claymore](https://github.com/Code-Nycticebus/claymore) is a C Game Engine designed by Nycticebus that uses RGFW as a backend.
 
