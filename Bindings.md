@@ -8,4 +8,4 @@ Feel free to do a pull request or file an issue if you want a binding added to t
 | Odin | MacOS, Linux, Windows | [RGFW-Odin](https://github.com/RSGL/RGFW-Odin) (outdated) |
 | C3 (WIP) | MacOS, Linux, Windows | [RGFW.c3](https://github.com/tonis2/rgfw.c3/tree/main) (outdated) |
 | Zig | Linux (?) | [rgfw-zig](https://codeberg.org/Zettexe/rgfw-zig) (outdated) |
-| Zig |  | ? |  [RGFW-zig](https://github.com/RSGL/RGFW-zig) |
+| Zig | ? |  [RGFW-zig](https://github.com/RSGL/RGFW-zig) |
