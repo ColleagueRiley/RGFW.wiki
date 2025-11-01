@@ -1,10 +1,11 @@
 # Bindings
 Feel free to do a pull request or file an issue if you want a binding added to the list
 
-| Language | platform | APIs | URL |
+| Language | platform | URL |
 | --- | --- | --- | --- |
-| C | MacOS, Linux, Windows | OpenGL, DirectX, Vulkan, Buffer | (This Repo) |
-| Python | MacOS, Linux, Windows | OpenGL and Buffer | [RGFW-Python](https://github.com/ColleagueRiley/RGFW-Python) |
-| Odin | MacOS, Linux, Windows | OpenGL and Buffer | [RGFW-Odin](https://github.com/ColleagueRiley/RGFW-Odin) |
-| C3 (WIP) | MacOS, Linux, Windows | ? Vulkan | [RGFW.c3](https://github.com/tonis2/rgfw.c3/tree/main) |
-| Zig | Linux (?) | ? OpenGL | [rgfw-zig](https://codeberg.org/Zettexe/rgfw-zig) |
+| C | MacOS, Linux, Windows | (This Repo) |
+| Python | MacOS, Linux, Windows | [RGFW-Python](https://github.com/RSGL/RGFW-Python) (outdated) |
+| Odin | MacOS, Linux, Windows | [RGFW-Odin](https://github.com/RSGL/RGFW-Odin) (outdated) |
+| C3 (WIP) | MacOS, Linux, Windows | [RGFW.c3](https://github.com/tonis2/rgfw.c3/tree/main) (outdated) |
+| Zig | Linux (?) | [rgfw-zig](https://codeberg.org/Zettexe/rgfw-zig) (outdated) |
+| Zig |  | ? |  [RGFW-zig](https://github.com/RSGL/RGFW-zig) |
