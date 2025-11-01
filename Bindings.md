@@ -2,7 +2,7 @@
 Feel free to do a pull request or file an issue if you want a binding added to the list
 
 | Language | platform | URL |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | C | MacOS, Linux, Windows | (This Repo) |
 | Python | MacOS, Linux, Windows | [RGFW-Python](https://github.com/RSGL/RGFW-Python) (outdated) |
 | Odin | MacOS, Linux, Windows | [RGFW-Odin](https://github.com/RSGL/RGFW-Odin) (outdated) |
