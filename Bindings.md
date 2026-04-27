@@ -9,4 +9,4 @@ Feel free to do a pull request or file an issue if you want a binding added to t
 | C3 (WIP) | MacOS, Linux, Windows | [RGFW.c3](https://github.com/tonis2/rgfw.c3/tree/main) (outdated) |
 | Zig | Linux (?) | [rgfw-zig](https://codeberg.org/Zettexe/rgfw-zig) (outdated) |
 | Zig | ? |  [RGFW-zig](https://github.com/RSGL/RGFW-zig) |
-| Haskell | ? | [hs-RGFW](https://git.mtgmonkey.net/Andromeda/hs-rgfw/src/branch/dev/)
+| Haskell | Linux & maybe others | [hs-RGFW](https://git.mtgmonkey.net/Andromeda/hs-rgfw/src/branch/master/)
